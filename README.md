@@ -50,7 +50,7 @@ Caffeinator uses a documented Windows function and has no third-party dependenci
 
 You need:
 
-- the .NET 9 SDK or later
+- the .NET 10 SDK or later
 - Visual Studio's **Desktop development with C++** workload, for the linker (only needed to publish)
 
 ```bash
